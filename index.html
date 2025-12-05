@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Finder</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <section class="carousel">
+        <div class="carousel-inner">
+            <img src="/assets/img/0524FEAT_SweetHeatHoisin-SerranoMeatballsandRiceNoodleSalad-healthy-meal-prep-c76adba65a77484b98d4c0283ee5cb8f.jpg" class="carousel-img active">
+            <img src="/assets/img/34-Meal-Train-Ideas-to-Comfort-Loved-Ones_Baked-Spaghetti_13X9BZ17_26331_C10_25_3b_FT.jpg" class="carousel-img">
+            <img src="/assets/img/bbq-protein-bowl-vertical-2-669579382b684.avif" class="carousel-img">
+        </div>
+
+        <div class="carousel-content">
+            <h1 class="big-title">Meal Finder</h1>
+            <h2>Discover Delicious Meals</h2>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search meal name">
+                <button id="searchBtn">Search</button>
+            </div>
+            <button id="discoverBtn" class="discover-btn">Discover Meal</button>
+        </div>
+    </section>
+
+    <section class="results-section">
+        <h2>Meals</h2>
+        <div id="mealResults" class="meal-grid"></div>
+    </section>
+
+    <script src="/assets/js/app.js"></script>
+</body>
+</html>
